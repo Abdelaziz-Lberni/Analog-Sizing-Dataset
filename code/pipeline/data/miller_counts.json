@@ -1,0 +1,13 @@
+{
+  "simulated_designs": 18960,
+  "dropped": {
+    "missing_sp": 43,
+    "nan": 0,
+    "zero": 0,
+    "negative": 0,
+    "pm": 1943
+  },
+  "max_within_anchor_ratio": 1.1051985358847243,
+  "final": 16974,
+  "n_groups": 1159
+}

@@ -1,0 +1,3 @@
+Place here the Miller OTA transistor models (not redistributed, see the top-level README):
+  simple_mos.lib  (ngspice corner wrapper: .lib tt/ss/ff including nmos1.scs and pmos1.scs)
+  nmos1.scs, pmos1.scs  (generic 180 nm BSIM3v3, level 49, model cards)

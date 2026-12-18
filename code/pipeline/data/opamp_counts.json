@@ -1,0 +1,13 @@
+{
+  "spec_source": "re-simulated with the evaluation netlist (s00 --full)",
+  "source_designs": 27999,
+  "dropped": {
+    "nan": 0,
+    "zero": 604,
+    "negative": 0,
+    "best_n": 395
+  },
+  "offset_and_tset_kept_in_npz": true,
+  "final": 27000,
+  "n_groups": 27000
+}

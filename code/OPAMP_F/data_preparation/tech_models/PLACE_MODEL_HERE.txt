@@ -1,0 +1,2 @@
+Place here the PTM 45 nm metal-gate/high-k model card as 45nm_model.txt
+(download from https://ptm.asu.edu/ ; see the top-level README).
